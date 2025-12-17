@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>Base</title>
+    <style>
+form{
+    width: 400px;
+    margin: auto;
+    background: #f7f7b2;
+    padding: 15px;
+    border-radius: 10px;
+}
+label{ display:block; margin-top:10px; }
+input, select, textarea, button{
+    width: 100%;
+    margin-top: 5px;
+    height: 40px;
+}
+</style>
+</head>
+<body>
+    <form action="/formulario" method="get"></form>
+    <label for="nombre">nombre</label>
+    <input type="text" name="nombre"/>
+    <select name="platillos" id="platillos">
+        <option value="">Selecciona</option>
+        <option value="tacos">Tacos</option>
+        <option value="enchiladas">Enchiladas</option>
+        <option value="pozole">pozole</option>
+        <option value="corundas">corundas</option>
+        <option value="horchata">agua de hotchata</option>
+        <option value="jamaica">agua de jamaica</option>
+        <option value="refresco">refresco</option>
+    </select>
+    <label>Cantidad</label>
+ <input type="number" id="cantidad" min="1" value="1" >
+    <label for="text">
+        <textarea name="Algo por agregar" id=""></textarea>
+    </label>
+
+
+    <label>Dirección</label>
+    <textarea id="direccion" placeholder="Algo por agregar"></textarea>
+  
+
+    <input type="submit"/>
+</body>
+</html>
